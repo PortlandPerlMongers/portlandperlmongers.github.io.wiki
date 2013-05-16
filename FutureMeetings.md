@@ -1,6 +1,6 @@
 # Upcoming Meetings
 
-Speakers wanted.  Contact [EricWilhelm](/EricWilhelm).
+Speakers wanted.  Contact [[EricWilhelm]].
 
 * [[meetings/March2013Meeting]] - "Moe, Moose, Rudolph, Mo, Moo, Mouse, Zeus, and Seuss (Perl with Objects)"
 
