@@ -9,9 +9,8 @@ Membership is free and open to everyone on a self-serve basis.  Just join the
 [[MailingList]] or add yourself to the members page, come to meetings, and have
 fun.
 
-Browse [[FutureMeetings]] to see what interesting topics await you in the
-upcoming months, or better yet, be the owner of your very own interesting topic
-and [[submit a talk|SubmittingTalks]] for one of our upcoming meetings.
-
-In the case that you have access to a time machine, you'll be happy to know that
-all of our [[past meetings|PastMeetings]] are meticulously documented!
+Browse [[future meetings|FutureMeetings]] to see what interesting topics await
+you in the upcoming months, or better yet, be the owner of your very own
+interesting topic and [[submit a talk|SubmittingTalks]] for one of our upcoming
+meetings. In the case that you have access to a time machine, you'll be happy to
+know that all of our [[past meetings|PastMeetings]] are meticulously documented!
