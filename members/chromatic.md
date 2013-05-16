@@ -1,0 +1,1 @@
+chromatic runs [Modern Perl Books](http://www.modernperlbooks.com/), co-owns [Onyx Neon](http://www.onyxneon.com/), and edits of [Perl.com](http://www.perl.com/).  He is a lead developer of Parrot, a designer of Perl 6, a contributor to Perl 5, and a napper.
