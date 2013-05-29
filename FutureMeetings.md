@@ -2,7 +2,7 @@
 
 Speakers wanted.  Contact [[EricWilhelm]].
 
-* [[meetings/March2013Meeting]] - "Moe, Moose, Rudolph, Mo, Moo, Mouse, Zeus, and Seuss (Perl with Objects)"
+* June 15th 2013 - "Simple Questions Should Have Simple Answers", [[MichaelSchwern]]
 
 # Wish List
 
