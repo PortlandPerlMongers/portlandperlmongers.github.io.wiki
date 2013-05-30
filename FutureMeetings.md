@@ -1,8 +1,8 @@
 # Upcoming Meetings
 
-Speakers wanted.  Contact [[EricWilhelm]].
+Speakers wanted.  Contact <del>[[EricWilhelm]]</del>.
 
-* June 15th 2013 - "Simple Questions Should Have Simple Answers", [[MichaelSchwern]]
+* [[Meeting-2013-June]] 15th - "Simple Questions Should Have Simple Answers", [[MichaelSchwern]]
 
 # Wish List
 
