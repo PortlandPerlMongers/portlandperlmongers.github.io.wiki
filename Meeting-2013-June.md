@@ -1,6 +1,6 @@
     Thursday, June 13th, 6:53pm at FreeGeek -- 1731 SE 10th Ave.
 
-# Simple Questions Should Have Simple Answers
+# Simple Questions Should Have Simple Answers + pdx.pm governance
 
 speaker: [[MichaelSchwern]]
 
@@ -14,3 +14,8 @@ Giving simple questions simple answers tells how to take action to make things e
 * How do you find it?
 * What are its benefits?
 * What happens when you don’t seek simplicity?
+
+
+# pdx.pm governance
+
+Before the presentation, we'll have a short discussion about the future of the monthly group meetings as Eric Wilhelm is no longer able to be the sole organizer.
