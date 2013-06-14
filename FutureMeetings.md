@@ -13,3 +13,13 @@ Speakers wanted.  Contact <del>[[EricWilhelm]]</del>.
 # Wish List
 
 If you would like to see a particular topic, put it on the [[MeetingWishlist]] page.
+
+# Default Meeting Ideas:
+
+* Extreme Module Makeover (pick a module off GitHub and submit patches)
+* Lightning Talks
+* Code Clinic (bring in your project and let's analyze) 
+* PDX.pm project night
+  * adopt a module
+  * perl5i
+* perl6 workshop
