@@ -14,6 +14,9 @@ Speakers wanted.  Contact <del>[[EricWilhelm]]</del>.
 
 If you would like to see a particular topic, put it on the [[MeetingWishlist]] page.
 
+* perl on windows
+* drama with IIS and perl
+
 # Default Meeting Ideas:
 
 * Extreme Module Makeover (pick a module off GitHub and submit patches)
