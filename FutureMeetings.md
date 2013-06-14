@@ -3,6 +3,12 @@
 Speakers wanted.  Contact <del>[[EricWilhelm]]</del>.
 
 * [[Meeting-2013-June]] 15th - "Simple Questions Should Have Simple Answers", [[MichaelSchwern]]
+* [[Meeting-2013-July]] 11th - TBD
+* [[Meeting-2013-August]] 8th - TBD
+* [[Meeting-2013-September]] 12th - TBD
+* [[Meeting-2013-October]] 10th - TBD
+* [[Meeting-2013-November]] 14th - TBD
+* [[Meeting-2013-December]] 12th - TBD
 
 # Wish List
 
