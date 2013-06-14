@@ -3,8 +3,8 @@
 Speakers wanted.  Contact <del>[[EricWilhelm]]</del>.
 
 * [[Meeting-2013-June]] 15th - "Simple Questions Should Have Simple Answers", [[MichaelSchwern]]
-* [[Meeting-2013-July]] 11th - TBD
-* [[Meeting-2013-August]] 8th - TBD
+* [[Meeting-2013-July]] 11th - "what is this perl5i thing?", [[MichaelSchwern]]
+* [[Meeting-2013-August]] 8th - "fennec 2.0 now with corperate sponsorship", [[Chad Granum]]
 * [[Meeting-2013-September]] 12th - TBD
 * [[Meeting-2013-October]] 10th - TBD
 * [[Meeting-2013-November]] 14th - TBD
