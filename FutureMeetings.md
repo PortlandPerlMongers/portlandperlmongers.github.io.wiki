@@ -25,4 +25,5 @@ If you would like to see a particular topic, put it on the [[MeetingWishlist]] p
 * PDX.pm project night
   * adopt a module
   * perl5i
+  * there is nothing on cpan for Zamboni [[https://metacpan.org/search?q=zamboni]]
 * perl6 workshop
