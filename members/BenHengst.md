@@ -6,3 +6,5 @@ I'm just a guy that does stuff, I'm notbenh on [CPAN](https://metacpan.org/autho
 * [Euler Bench](http://pdx.pm.org/kwiki/index.cgi?August2009Meeting)
 * [Moose](http://pdx.pm.org/kwiki/index.cgi?March2008Meeting)
 * [Decision::ParseTree](http://pdx.pm.org/kwiki/index.cgi?October2007Meeting)
+
+If you have a question about getting free books from [[http://oreilly.com/]] or if there are missing meeting announcements then get a hold of me [[http://about.notbenh.info/]].
