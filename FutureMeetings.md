@@ -23,6 +23,7 @@ If you would like to see a particular topic, put it on the [[MeetingWishlist]] p
 * Lightning Talks
 * Code Clinic (bring in your project and let's analyze) 
 * PDX.pm project night
+  * common problem fiesta (like @_heumann's regex over nested-data-structure)
   * adopt a module
   * perl5i
   * there is nothing on cpan for Zamboni [[https://metacpan.org/search?q=zamboni]]
