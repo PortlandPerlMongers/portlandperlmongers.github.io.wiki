@@ -3,7 +3,7 @@
 (please add yourself if you aren't here yet :-)
 
 * [Adrien Thebo](AdrienThebo)
-* AJWeinzettel
+* AJ Weinzettel
 * [Allison Randal](AllisonRandal)
 * [Amy Farrell](AmyFarrell)
 * [Audrey Eschright](AudreyEschright)
