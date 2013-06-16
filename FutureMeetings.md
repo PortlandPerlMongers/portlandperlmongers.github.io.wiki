@@ -1,6 +1,6 @@
 # Upcoming Meetings
 
-Speakers wanted.  Contact <del>[[EricWilhelm]]</del>.
+Speakers wanted.  Contact [[MailingList]].
 
 * [[Meeting-2013-June]] 15th - "Simple Questions Should Have Simple Answers", [[MichaelSchwern]]
 * [[Meeting-2013-July]] 11th - "what is this perl5i thing?", [[MichaelSchwern]]
