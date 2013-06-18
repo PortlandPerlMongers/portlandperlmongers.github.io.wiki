@@ -7,8 +7,9 @@
   * Contact @notbenh to send out reminders
 * show up before time
   * meetings start at 6:53
-* have a key:
+* Have a Free Geek keyholder
   * requires a key holder
+    * @schwern, @exodist, @notbenh, @exodist, Anthony Johnson
     * alarm code
     * go thru orientation
 * Put a sign on the door saying "Portland Perl Mongers"
