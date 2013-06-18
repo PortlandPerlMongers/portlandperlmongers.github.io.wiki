@@ -9,7 +9,7 @@
   * meetings start at 6:53
 * Have a Free Geek keyholder
   * requires a key holder
-    * @schwern, @exodist, @notbenh, @exodist, Anthony Johnson
+    * @schwern, @exodist, @notbenh, @exodist, Anthony Johnson, Eric Willhelm
     * alarm code
     * go thru orientation
 * Put a sign on the door saying "Portland Perl Mongers"
