@@ -1,5 +1,7 @@
 ## 2013
 
+* [[Meeting-2013-September]] - "fennec 2.0 now with corperate sponsorship", [[Chad Granum]]
+* [[Meeting-2013-August]] - The Perl Renaissance, Paul Fenwick
 * [[May2013Meeting]]
 * [[April2013Meeting]]
 * [[March2013Meeting]]

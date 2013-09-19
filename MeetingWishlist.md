@@ -4,6 +4,12 @@ A list of possible [[FutureMeetings]] topics.  If you have expertise you would
 like to share with the group that covers one of these topics, please contact
 [[FearlessJosh]] with your availability.
 
+* rPi, microcontroller, Parallella projects
+  * Hardware projects using Raspberry Pi, Arduino/Atmel/PIC/etc, or Parallella.
+
+* Perl on Windows and/or IIS
+  * Common issues running Perl in Windows environments
+
 * How to Know What to Steal
   * Choosing good modules from CPAN and other general advice on finding and evaluating open-source code.
 

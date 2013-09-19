@@ -2,8 +2,6 @@
 
 Speakers wanted, to apply start a conversation on the [[MailingList]].
 
-* [[Meeting-2013-August]] 1st - The Perl Renaissance, Paul Fenwick
-* [[Meeting-2013-September]] 12th - "fennec 2.0 now with corperate sponsorship", [[Chad Granum]]
 * [[Meeting-2013-October]] 10th - TBD
 * [[Meeting-2013-November]] 14th - TBD
 * [[Meeting-2013-December]] 12th - TBD
@@ -11,9 +9,6 @@ Speakers wanted, to apply start a conversation on the [[MailingList]].
 # Wish List
 
 If you would like to see a particular topic, put it on the [[MeetingWishlist]] page.
-
-* perl on windows
-* drama with IIS and perl
 
 # Default Meeting Ideas:
 
