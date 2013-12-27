@@ -2,9 +2,7 @@
 
 Speakers wanted, to apply start a conversation on the [[MailingList]].
 
-* [[Meeting-2013-October]] 10th - Show and Tell Night
-* [[Meeting-2013-November]] 14th - TBD
-* [[Meeting-2013-December]] 12th - TBD
+* [[Meeting-2014-January]] 9th - TBD
 
 # Wish List
 
