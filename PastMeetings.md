@@ -1,5 +1,8 @@
 ## 2013
 
+* [[Meeting-2013-December]] 12th - Hack Night
+* [[Meeting-2013-November]] 14th - ØMQ and Perl
+* [[Meeting-2013-October]] 10th - Show and Tell Night
 * [[Meeting-2013-September]] - "fennec 2.0 now with corperate sponsorship", [[Chad Granum]]
 * [[Meeting-2013-August]] - The Perl Renaissance, Paul Fenwick
 * [[May2013Meeting]]
