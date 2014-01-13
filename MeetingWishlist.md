@@ -4,6 +4,10 @@ A list of possible [[FutureMeetings]] topics.  If you have expertise you would
 like to share with the group that covers one of these topics, please contact
 [[FearlessJosh]] with your availability.
 
+* Maintaining a DarkPAN
+  * Introduction to DarkPAN
+  * Compare DarkPAN solutions
+
 * rPi, microcontroller, Parallella projects
   * Hardware projects using Raspberry Pi, Arduino/Atmel/PIC/etc, or Parallella.
 
