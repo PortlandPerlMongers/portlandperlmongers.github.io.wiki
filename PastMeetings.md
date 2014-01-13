@@ -1,5 +1,6 @@
 ## 2013
 
+* [[Meeting-2014-January]] 9th - Module Interface/API Design
 * [[Meeting-2013-December]] 12th - Hack Night
 * [[Meeting-2013-November]] 14th - ØMQ and Perl
 * [[Meeting-2013-October]] 10th - Show and Tell Night
