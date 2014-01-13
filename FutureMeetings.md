@@ -2,7 +2,7 @@
 
 Speakers wanted, to apply start a conversation on the [[MailingList]].
 
-* [[Meeting-2014-January]] 9th - TBD
+* [[Meeting-2014-February]] 13th - TBD
 
 # Wish List
 
