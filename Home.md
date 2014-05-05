@@ -3,9 +3,7 @@
 PDX.pm meetings are on the second Thursday of each month at 6:53pm, typically at
 [Free Geek](http://freegeek.org/).  Meetings are free-of-charge and all are welcome.
 
-Joining [[PortlandPerlMongerMembers]] is free and open to everyone on a self-serve basis.  
-Just join the [[MailingList]] or add yourself to the members page, come to meetings, and have
-fun.
+Joining [[PortlandPerlMongerMembers]] is free and open to everyone on a self-serve basis.  Just join the [[MailingList]] or add yourself to [[the members page|PortlandPerlMongerMembers]], come to meetings, and have fun.
 
 Browse [[future meetings|FutureMeetings]] to see what interesting topics await
 you in the upcoming months, or better yet, be the owner of your very own
