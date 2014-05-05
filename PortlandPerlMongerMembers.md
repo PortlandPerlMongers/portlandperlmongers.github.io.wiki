@@ -16,6 +16,7 @@
 * [Chris Dawson](ChrisDawson)
 * [Chris Handy](ChrisHandy)
 * [Chris Valaas](ChrisValaas)
+* [Chris Weyl](/RsrchBoy)
 * [chromatic](chromatic)
 * [Colin Anderson](ColinAnderson)
 * [Conor Todd](ConorTodd)
