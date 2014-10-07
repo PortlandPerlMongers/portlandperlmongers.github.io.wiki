@@ -2,7 +2,7 @@
 
 Speakers wanted, to apply start a conversation on the [[MailingList]].
 
-* [[Meeting-2014-August]] - TBD
+* [[Meeting-2014-October]] - Andrew Fresh - Duct Taping some P to your CGI
 
 # Wish List
 
