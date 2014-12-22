@@ -2,11 +2,11 @@
 
 * [[Meeting-2014-December]] - Test::More review
 * Meeting-2014-November - Cancelled
-* [[Meeting-2014-October]]
-* [[Meeting-2014-September]]
-* [[Meeting-2014-August]]
-* [[Meeting-2014-July]]
-* [[Meeting-2014-June]]
+* [[Meeting-2014-October]] - Duct taping some P to your CGI
+* [[Meeting-2014-September]] - Some Random Talk
+* [[Meeting-2014-August]] - Web development with Plack and Kelp
+* [[Meeting-2014-July]] - Highly Functional Programming
+* [[Meeting-2014-June]] - Deploying Perl Applications with Carton
 * [[Meeting-2014-May]]
 * [[Meeting-2014-April]]
 * [[Meeting-2014-March]]
