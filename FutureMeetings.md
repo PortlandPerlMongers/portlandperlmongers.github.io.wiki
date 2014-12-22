@@ -1,8 +1,9 @@
+**Speakers wanted. If you have a topic you would like to give a talk on, reach out to one of the organizers on the [[MailingList]] or on `#pdx.pm` on `irc.perl.org`.**
+
 # Upcoming Meetings
 
-Speakers wanted, to apply start a conversation on the [[MailingList]].
-
-* [[Meeting-2014-October]] - Andrew Fresh - Duct Taping some P to your CGI
+* [[Meeting-2015-January]]
+* [[Meeting-2015-February]]
 
 # Wish List
 
