@@ -74,5 +74,6 @@
 * [Tim Howe](TimHowe)
 * [Todd Caine](ToddCaine)
 * [Tom Keller](TomKeller)
+* [VM Brasseur](VMBrasseur)
 * [Zachary Zurflu](Zachary-Zurflu)
 
