@@ -17,3 +17,14 @@ Highlights of this open source package include:
  - Ability to compile standalone C programs for tasks such as prime count, primality tests, primality proving, and primality certificate verification.
 
 The random primes and primality testing/proving have been used in some new crypto modules, replacing older CPAN modules that were slower and had defects. The ECPP verifier written as part of this project is being used by FactorDB. In less than a year of use, simple Perl scripts using this module have been able to find over 47% of all current record prime gaps. Numerous defects in other open source packages have been identified during testing of this module.
+
+Meeting Notes
+-------------
+
+If you have comments on the talk or slides, email Dana
+
+* [Math::Prime::Util](https://metacpan.org/pod/Math::Prime::Util)
+* [Math::GMP](http://search.cpan.org/~turnstep/Math-GMP-2.07/lib/Math/GMP.pm)
+* [Project Euler](https://projecteuler.net/)
+* [CPAN Pull Request Challenge](http://blogs.perl.org/users/neilb/2014/12/take-the-2015-cpan-pull-request-challenge.html)
+* [OSCON CFP](http://www.oscon.com/open-source-2015/public/cfp/360)
