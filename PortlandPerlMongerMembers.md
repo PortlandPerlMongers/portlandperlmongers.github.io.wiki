@@ -61,6 +61,7 @@
 * [Randall Hansen](RandallHansen)
 * [Randall Lucas](RandallLucas)
 * [Randal Schwartz](RandalSchwartz)
+* [Rick Case] (iamsolaplexus)
 * [Robert Buels](RobertBuels)
 * [Robert Leap](RobertLeap)
 * [Ron Lunde](RonLunde)
