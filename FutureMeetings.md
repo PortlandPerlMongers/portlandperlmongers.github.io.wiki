@@ -2,7 +2,7 @@
 
 # Upcoming Meetings
 
-* [[Meeting-2016-November]]
+* [[Meeting-2016-November---Funk:-A-Library-for-Functional-Programming]]
 * [[Meeting-2015-January]]
 * [[Meeting-2015-February]]
 
