@@ -2,6 +2,7 @@
 
 # Upcoming Meetings
 
+* [[Meeting-2016-November]]
 * [[Meeting-2015-January]]
 * [[Meeting-2015-February]]
 
