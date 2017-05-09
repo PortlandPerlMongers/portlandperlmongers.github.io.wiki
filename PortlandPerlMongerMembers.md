@@ -66,6 +66,7 @@
 * [Robert Leap](RobertLeap)
 * [Ron Lunde](RonLunde)
 * [Russell Silva](RussellSilva)
+* [Sergey Kolychev](SergeyKolychev)
 * [Scott Ulmen](ScottUlmen)
 * [Sean Ellefson](SeanEllefson)
 * [Sherri Montgomery](SherriMontgomery)
